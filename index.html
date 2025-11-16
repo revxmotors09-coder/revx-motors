@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RevX Motors Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>RevX Motors Showroom</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#cars">Cars</a>
+            <a href="#bikes">Bikes</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="intro">
+        <h2>Welcome to RevX Motors!</h2>
+        <p>Experience the power, luxury, and performance of the world’s finest vehicles.</p>
+    </section>
+
+    <!-- Cars Section -->
+    <section id="cars" class="vehicles">
+        <h2>Luxury Cars</h2>
+
+        <div class="vehicle-card">
+            <img src="images/bugatti-bolide.jpg" alt="Bugatti Bolide">
+            <h3>Bugatti Bolide</h3>
+            <p>Price: ₹36,00,00,000</p>
+            <button class="read-more-btn" onclick="openPopup('bugatti')">Read More</button>
+        </div>
+       <!-- Popup must be OUTSIDE the card -->
+<div id="bugatti" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('bugatti')">&times;</span>
+    <h2>Bugatti Bolide</h2>
+      <p class="tagline">🏁 The ultimate track-only hypercar.</p>
+    <p>The Bugatti Bolide is an experimental hypercar powered by a quad-turbo W16 engine producing 1,577 hp.
+Built purely for the track, it showcases extreme aerodynamics and unmatched speed innovation.</p>
+<h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>8.0L Quad-Turbo W16</td></tr>
+      <tr><td>Horsepower:</td><td>1577 HP</td></tr>
+      <tr><td>Top Speed:</td><td>500+ km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>2.2 seconds</td></tr>
+    </table>
+
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Carbon-fiber monocoque frame</li>
+      <li>Limited to 40 units</li>
+      <li>Lightweight titanium exhaust</li>
+      <li>7-Speed dual-clutch transmission</li>
+    </ul>
+
+    <p><strong>Price:</strong> ₹36,00,00,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Bugatti Bolide')">Buy Now</button>
+  </div>
+</div>
+               
+        <div class="vehicle-card">
+            <img src="images/bmw-m4-competition.jpg" alt="BMW M4 Competition">
+            <h3>BMW M4 Competition</h3>
+            <p>Price: ₹1,81,00,000</p>
+             <button class="read-more-btn" onclick="openPopup('bmw')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+<div id="bmw" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('bmw')">&times;</span>
+    <h2>BMW M4 Competition</h2>
+    <p class="tagline">🏎️ Precision meets luxury.</p>
+    <p>The BMW M4 Competition features a 3.0 L twin-turbo inline-6 producing 510 hp for breathtaking acceleration.
+It blends precise handling, daily usability, and track-ready performance in true M style.</p>
+<h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>3.0L Twin-Turbo Inline-6</td></tr>
+      <tr><td>Horsepower:</td><td>510 HP</td></tr>
+      <tr><td>Top Speed:</td><td>250 km/h (limited)</td></tr>
+      <tr><td>0–100 km/h:</td><td>3.9 seconds</td></tr>
+    </table>
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Adaptive M suspension</li>
+      <li>Carbon-fiber roof</li>
+      <li>M xDrive all-wheel drive</li>
+      <li>Track driving mode</li>
+    </ul>
+    <p><strong>Price:</strong> ₹1,81,00,000</p>
+    <button class="buy-btn" onclick="fakeBuy('BMW M4 Competition')">Buy Now</button>
+  </div>
+</div>
+        
+        <div class="vehicle-card">
+            <img src="images/Merc-Benz-G-Class.jpg" alt="Mercedes-Benz G-Class">
+            <h3>Mercedes-Benz G-Class</h3>
+            <p>Price: ₹2,55,00,000</p>
+            <button class="read-more-btn" onclick="openPopup('gclass')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+<div id="gclass" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('gclass')">&times;</span>
+    <h2>Mercedes-Benz G-Class</h2>
+    <p class="tagline">🛞 Luxury meets rugged power.</p>
+    <p>The iconic G-Wagon combines rugged off-road strength with luxurious interiors and cutting-edge tech. Its handcrafted V8 engine delivers immense power and timeless presence on any terrain.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>3.0L Twin-Turbo Inline-6</td></tr>
+      <tr><td>Horsepower:</td><td>510 HP</td></tr>
+      <tr><td>Top Speed:</td><td>250 km/h (limited)</td></tr>
+      <tr><td>0–100 km/h:</td><td>3.9 seconds</td></tr>
+    </table>
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Adaptive M suspension</li>
+      <li>Carbon-fiber roof</li>
+      <li>M xDrive all-wheel drive</li>
+      <li>Track driving mode</li>
+    </ul>
+    <p><strong>Price:</strong> ₹1,81,00,000</p>
+    <button class="buy-btn" onclick="fakeBuy('BMW M4 Competition')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/lamborghini-reveulto.jpg" alt="Lamborghini Revuelto">
+            <h3>Lamborghini Revuelto</h3>
+            <p>Price: ₹8,89,00,000</p>
+            <button class="read-more-btn" onclick="openPopup('revuelto')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+<div id="revuelto" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('revuelto')">&times;</span>
+    <h2>Lamborghini Reveulto</h2>
+    <p class="tagline">⚡ The electrified V12 supercar.</p>
+    <p>Lamborghini’s first hybrid V12 supercar produces 1,001 hp through a mix of electric and combustion power. It redefines performance with futuristic design and electrified aggression.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>6.5L V12 Hybrid</td></tr>
+      <tr><td>Horsepower:</td><td>1001 HP</td></tr>
+      <tr><td>Top Speed:</td><td>350 km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>2.5 seconds</td></tr>
+    </table>
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Plug-in hybrid powertrain</li>
+      <li>All-wheel drive</li>
+      <li>Active aerodynamics</li>
+      <li>Digital cockpit design</li>
+    </ul>
+    <p><strong>Price:</strong> ₹8,89,00,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Lamborghini Revuelto')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/ferrari-sf90-stradale.jpg" alt="Ferrari SF90 Stradale">
+            <h3>Ferrari SF90 Stradale</h3>
+            <p>Price: ₹8,62,00,000</p>
+            <button class="read-more-btn" onclick="openPopup('sf90')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+<div id="sf90" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('sf90')">&times;</span>
+    <h2>Ferrari SF90 Stradale</h2>
+    <p class="tagline">🐎 Hybrid power. Pure Ferrari soul.</p>
+    <p>A 986 hp plug-in hybrid masterpiece that merges Ferrari’s racing heritage with modern innovation. Its aerodynamic body and instant torque create a truly electrifying driving experience.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>4.0L V8 Twin-Turbo Hybrid</td></tr>
+      <tr><td>Horsepower:</td><td>986 HP</td></tr>
+      <tr><td>Top Speed:</td><td>340 km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>2.5 seconds</td></tr>
+    </table>
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Three electric motors</li>
+      <li>E-Drive and Hybrid modes</li>
+      <li>Carbon-ceramic brakes</li>
+      <li>Dual-clutch 8-speed gearbox</li>
+    </ul>
+    <p><strong>Price:</strong> ₹8,62,00,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Ferrari SF90 Stradale')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/defender.jpg" alt="Range Rover Defender">
+            <h3>Range Rover Defender</h3>
+            <p>Price: ₹2,60,00,000</p>
+            <button class="read-more-btn" onclick="openPopup('defender')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+<div id="defender" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('defender')">&times;</span>
+    <h2>Range Rover Defender</h2>
+    <p class="tagline">🌍 Adventure meets sophistication.</p>
+    <p>The Defender delivers off-road capability and refined comfort in a bold, modern design. Engineered for adventure, it pairs luxury with durability for any journey.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>3.0L Turbocharged Inline-6</td></tr>
+      <tr><td>Horsepower:</td><td>395 HP</td></tr>
+      <tr><td>Top Speed:</td><td>208 km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>6.0 seconds</td></tr>
+    </table>
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>All-terrain progress control</li>
+      <li>Air suspension</li>
+      <li>Water wading up to 900 mm</li>
+      <li>Touch Pro infotainment</li>
+    </ul>
+    <p><strong>Price:</strong> ₹2,60,00,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Range Rover Defender')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/merc-maybach-gls.jpg" alt="Mercedes-Benz Maybach GLS">
+            <h3>Mercedes-Benz Maybach GLS</h3>
+            <p>Price: ₹3,71,00,000</p>
+            <button class="read-more-btn" onclick="openPopup('maybach')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+<div id="maybach" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('maybach')">&times;</span>
+    <h2>Mercedes-Benz Maybach GLS</h2>
+    <p class="tagline">👑 First-class luxury on every drive.</p>
+    <p>A flagship SUV offering first-class comfort, advanced tech, and effortless V8 power. Inside, every detail reflects handcrafted luxury made for the elite.</p>
+     <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>4.0L V8 Biturbo</td></tr>
+      <tr><td>Horsepower:</td><td>557 HP</td></tr>
+      <tr><td>Top Speed:</td><td>250 km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>4.9 seconds</td></tr>
+    </table>
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>First-class rear seating</li>
+      <li>MBUX infotainment</li>
+      <li>Adaptive air suspension</li>
+      <li>Luxury ambient lighting</li>
+    </ul>
+    <p><strong>Price:</strong> ₹3,71,00,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Mercedes-Benz Maybach GLS')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/rr-phantom.jpg" alt="Rolls-Royce Phantom VIII EWB">
+            <h3>Rolls-Royce Phantom VIII EWB</h3>
+            <p>Price: ₹22,00,00,000</p>
+            <button class="read-more-btn" onclick="openPopup('phantom')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+<div id="Phantom" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('phantom')">&times;</span>
+    <h2>Rolls-Royce Phantom VIII EWB</h2>
+    <p class="tagline">💎 The ultimate expression of prestige.</p>
+    <p>The Phantom EWB stands as the ultimate symbol of prestige and craftsmanship. Its whisper-quiet V12 and bespoke interiors define absolute automotive luxury.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>6.75L V12 Twin-Turbo</td></tr>
+      <tr><td>Horsepower:</td><td>563 HP</td></tr>
+      <tr><td>Top Speed:</td><td>250 km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>5.4 seconds</td></tr>
+    </table>
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Extended Wheelbase luxury</li>
+      <li>Starlight headliner</li>
+      <li>Handcrafted interiors</li>
+      <li>Bespoke customization</li>
+    </ul>
+    <p><strong>Price:</strong> ₹22,00,00,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Rolls-Royce Phantom VIII EWB')">Buy Now</button>
+  </div>
+</div>
+    </section>
+
+    <!-- Bikes Section -->
+    <section id="bikes" class="vehicles">
+        <h2>Premium Bikes</h2>
+
+        <div class="vehicle-card">
+            <img src="images/street-triple-rs.jpg" alt="Triumph Street Triple RS">
+            <h3>Triumph Street Triple RS</h3>
+            <p>Price: ₹15,37,864</p>
+            <button class="read-more-btn" onclick="openPopup('triumph')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+         <div id="triumph" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('triumph')">&times;</span>
+    <h2>Triumph Street Triple RS</h2>
+    <p class="tagline">🏁 Sharp. Agile. Born to perform.</p>
+    <p>Powered by a 765 cc inline-three, it delivers razor-sharp handling and thrilling mid-range punch. A lightweight naked bike built for speed, agility, and pure rider connection.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>765cc Inline-3</td></tr>
+      <tr><td>Horsepower:</td><td>121 HP</td></tr>
+      <tr><td>Top Speed:</td><td>230 km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>3.5 seconds</td></tr>
+    </table>
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>5 riding modes</li>
+      <li>Quickshifter</li>
+      <li>Fully adjustable suspension</li>
+      <li>TFT display</li>
+    </ul>
+    <p><strong>Price:</strong> ₹15,37,864</p>
+    <button class="buy-btn" onclick="fakeBuy('Triumph Street Triple RS')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/gt-650.jpg" alt="Royal Enfield Continental GT 650">
+            <h3>Royal Enfield Continental GT 650</h3>
+            <p>Price: ₹3,48,000</p>
+            <button class="read-more-btn" onclick="openPopup('gt650')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+         <div id="gt650" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('gt650')">&times;</span>
+    <h2>Royal Enfield Continental GT 650</h2>
+    <p class="tagline">☕ Classic café racer reborn.</p>
+    <p>A retro café-racer blending timeless design with a smooth 648 cc twin-cylinder engine. It combines old-school charm with modern refinement and reliability.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>648cc Parallel Twin</td></tr>
+      <tr><td>Horsepower:</td><td>47 HP</td></tr>
+      <tr><td>Top Speed:</td><td>170 km/h</td></tr>
+      <tr><td>Weight:</td><td>198 kg</td></tr>
+    </table>
+
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Retro café racer design</li>
+      <li>Dual-channel ABS</li>
+      <li>Upswept exhausts</li>
+      <li>Clip-on handlebars</li>
+    </ul>
+
+    <p><strong>Price:</strong> ₹3,48,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Royal Enfield Continental GT 650')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/ducati-panigale-v4.jpg" alt="Ducati Panigale V4">
+            <h3>Ducati Panigale V4</h3>
+            <p>Price: ₹24,80,000</p>
+            <button class="read-more-btn" onclick="openPopup('ducati')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+         <div id="ducati" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('ducati')">&times;</span>
+    <h2>Ducati Panigale V4</h2>
+    <p class="tagline">🔥 Italian passion meets MotoGP performance.</p>
+    <p>Born from MotoGP DNA, the Panigale V4 packs over 200 hp from its 1103 cc Desmosedici engine. Every curve and component is engineered for pure racing adrenaline.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>1103cc V4</td></tr>
+      <tr><td>Horsepower:</td><td>214 HP</td></tr>
+      <tr><td>Top Speed:</td><td>299 km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>2.8 seconds</td></tr>
+    </table>
+
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Brembo Stylema brakes</li>
+      <li>Fully adjustable suspension</li>
+      <li>Aerodynamic winglets</li>
+      <li>Quick shift up/down gearbox</li>
+    </ul>
+
+    <p><strong>Price:</strong> ₹24,80,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Ducati Panigale V4')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/bmw-m1000-xr.jpg" alt="BMW M 1000 XR">
+            <h3>BMW M 1000 XR</h3>
+            <p>Price: ₹48,63,000</p>
+            <button class="read-more-btn" onclick="openPopup('m1000xr')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+         <div id="m1000xr" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('m1000xr')">&times;</span>
+    <h2>BMW M 1000 XR</h2>
+    <p class="tagline">💨 The world’s fastest adventure sport bike.</p>
+    <p>The M 1000 XR is a super sport-tourer blending 200 hp performance with long-distance comfort. Aerodynamic design and M aerowing tech deliver stability at high speeds.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>999cc Inline-4</td></tr>
+      <tr><td>Horsepower:</td><td>201 HP</td></tr>
+      <tr><td>Top Speed:</td><td>275 km/h</td></tr>
+      <tr><td>0–100 km/h:</td><td>3.2 seconds</td></tr>
+    </table>
+
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>M Winglets for better stability</li>
+      <li>Dynamic traction control</li>
+      <li>Multiple ride modes</li>
+      <li>Adjustable suspension</li>
+    </ul>
+
+    <p><strong>Price:</strong> ₹48,63,000</p>
+    <button class="buy-btn" onclick="fakeBuy('BMW M 1000 XR')">Buy Now</button>
+  </div>
+</div>
+
+        <div class="vehicle-card">
+            <img src="images/harley-davidson-sportster-s.jpg" alt="Harley Davidson Sportster S">
+            <h3>Harley Davidson Sportster S</h3>
+            <p>Price: ₹18,05,000</p>
+            <button class="read-more-btn" onclick="openPopup('harley')">Read More</button>
+        </div>
+        <!-- Popup must be OUTSIDE the card -->
+        <div id="harley" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup('harley')">&times;</span>
+    <h2>Harley Davidson Sportster S</h2>
+    <p class="tagline">🏍️ Power. Style. Legacy.</p>
+    <p>A muscular cruiser powered by the Revolution Max 1250T engine for raw torque and style. It merges classic Harley attitude with cutting-edge performance technology.</p>
+    <h3>Specifications</h3>
+    <table class="specs">
+      <tr><td>Engine:</td><td>1250cc V-Twin</td></tr>
+      <tr><td>Horsepower:</td><td>121 HP</td></tr>
+      <tr><td>Top Speed:</td><td>230 km/h</td></tr>
+      <tr><td>Weight:</td><td>228 kg</td></tr>
+    </table>
+
+    <h3>Key Features</h3>
+    <ul class="features">
+      <li>Revolution Max 1250T engine</li>
+      <li>Full digital TFT display</li>
+      <li>LED lighting and cruise control</li>
+      <li>Sporty riding posture</li>
+    </ul>
+
+    <p><strong>Price:</strong> ₹18,05,000</p>
+    <button class="buy-btn" onclick="fakeBuy('Harley Davidson Sportster S')">Buy Now</button>
+  </div>
+</div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="enquiry" class="contact-form">
+      <section>
+    <h2>Book Your Dream Vehicle</h2>
+
+    <form action="https://formspree.io/f/xrbryvvl" method="POST" onsubmit="showThanks(event)">
+      <label>Your Name:</label><br>
+      <input type="text" name="name" placeholder="Enter your name" required><br>
+
+      <label>Email:</label><br>
+      <input type="email" name="email" placeholder="Enter your email" required><br>
+
+      <label>Phone:</label><br>
+      <input type="tel" name="phone" placeholder="Enter your phone number" required><br>
+
+      <label>Vehicle Interested In:</label><br>
+      <select id="vehicleSelect" name="vehicle" required>
+        <option value="">Select a Vehicle</option>
+        <option>Bugatti Bolide</option>
+        <option>BMW M4 Competition</option>
+        <option>Lamborghini Revuelto</option>
+        <option>Ferrari SF90 Stradale</option>
+        <option>Range Rover Defender</option>
+        <option>Harley Davidson Sportster S</option>
+        <option>Royal Enfield Continental GT 650</option>
+        <option>Triumph Street Triple RS</option>
+        <option>BMW M 1000 XR</option>
+        <option>Ducati Panigale V4</option>
+        <option>Mercedes-Benz G-Class</option>
+        <option>Mercedes-Benz Maybach GLS</option>
+        <option>Rolls-Royce Phantom VIII EWB</option>
+      </select><br>
+
+      <button type="submit" class="enquiry-btn">Submit Enquiry</button>
+    </form>
+  </section>
+
+  <script>
+    function showThanks(event) {
+      event.preventDefault();
+      alert("📩 Thank you for your enquiry!\nOur team will contact you shortly.");
+      event.target.submit(); // allows form to still send data after showing alert
+    }
+  </script>
+      
+        <h2>Contact Us</h2>
+        <p>
+  <a href="tel:+918600438013">📞 Call Now</a> | 
+  <a href="mailto:revxmotors09@gmail.com">✉️ Email Us</a>
+</p>
+        <p>Email: <a href="mailto:revxmotors09@gmail.com">revxmotors09@gmail.com</a></p>
+        <p>Phone: +91 86004 38013</p>
+        <p>Address: RevX Motors Showroom, Pune</p>
+    </section>
+
+    <footer>
+        <p>© 2025 RevX Motors Showroom. All rights reserved.</p>
+    </footer>
+    
+    <script>
+function fakeBuy(vehicle) {
+  // set dropdown value
+  const vehicleSelect = document.getElementById('vehicleSelect');
+  if (vehicleSelect) {
+    vehicleSelect.value = vehicle;
+  }
+
+  // scroll smoothly to form
+  const formSection = document.getElementById('enquiry');
+  if (formSection) {
+    formSection.scrollIntoView({ behavior: 'smooth' });
+  }
+}
+</script>
+
+ <script>
+function openPopup(id) {
+  document.getElementById(id).style.display = 'flex';
+}
+
+function closePopup(id) {
+  document.getElementById(id).style.display = 'none';
+}
+window.onclick = function(event) {
+    const popups = document.getElementsByClassName('popup');
+    for (let popup of popups) {
+      if (event.target === popup) {
+        popup.style.display = 'none';
+      }
+    }
+  }
+</script>   
+</body>
+</html>
+
